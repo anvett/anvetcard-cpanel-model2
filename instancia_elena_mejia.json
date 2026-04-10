@@ -1,0 +1,239 @@
+{
+  "profile": {
+    "name": "Elena Mejía",
+    "title": "Especialista en Planificación Financiera",
+    "description": "Invertir en ti mismo es la mejor inversión. Asesoría estratégica para organizar tu dinero, invertir globalmente y construir un patrimonio sólido a largo plazo.",
+    "image": "/assets/images/profile/profile.jpg",
+    "phone": "+593967592032",
+    "website": ""
+  },
+
+  "contact": [
+    {
+      "type": "phone",
+      "icon": "/assets/icons/call.png",
+      "text": "Llamar",
+      "action": "tel:+593967592032"
+    },
+    {
+      "type": "email",
+      "icon": "/assets/icons/email.png",
+      "text": "Email",
+      "action": "mailto:placeholder@email.com"
+    },
+    {
+      "type": "location",
+      "icon": "/assets/icons/location.png",
+      "text": "Ubicación",
+      "address": "Quito – Ecuador",
+      "hours": "Atención con cita previa",
+      "googleMapsLink": "https://maps.google.com?q=Quito,Ecuador"
+    },
+    {
+      "type": "whatsapp",
+      "icon": "/assets/icons/whatsapp.png",
+      "text": "WhatsApp",
+      "action": "https://wa.me/593967592032?text=Hola%20Elena,%20quisiera%20información%20sobre%20planificación%20financiera."
+    }
+  ],
+
+  "socialLinks": [
+    {
+      "type": "tiktok",
+      "icon": "tiktok.png",
+      "url": "https://www.tiktok.com/@elenamejiap?_r=1&_t=ZS-94OPbD8TutU",
+      "text": "TikTok"
+    },
+    {
+      "type": "facebook",
+      "icon": "facebook.png",
+      "url": "https://facebook.com/",
+      "text": "Facebook"
+    },
+    {
+      "type": "instagram",
+      "icon": "instagram.png",
+      "url": "https://instagram.com/",
+      "text": "Instagram"
+    },
+    {
+      "type": "linkedin",
+      "icon": "linkedin.png",
+      "url": "https://linkedin.com/",
+      "text": "LinkedIn"
+    }
+  ],
+
+  "products": [
+    {
+      "title": "Análisis de tu Situación Financiera",
+      "type": "image",
+      "image": "/assets/images/services/analisis.jpg",
+      "description": [
+        "Evaluación completa de ingresos, gastos y patrimonio",
+        "Análisis de metas financieras a corto y largo plazo",
+        "Identificación de oportunidades de crecimiento",
+        "Diagnóstico de riesgos financieros",
+        "Diseño inicial de estrategia financiera"
+      ],
+      "highlight": "El primer paso para tomar control de tu dinero"
+    },
+    {
+      "title": "Diseño de Estrategia de Inversión",
+      "type": "image",
+      "image": "/assets/images/services/inversion.jpg",
+      "description": [
+        "Construcción de portafolios diversificados",
+        "Selección de inversiones internacionales",
+        "Optimización de riesgo y rendimiento",
+        "Estrategias de crecimiento patrimonial",
+        "Planificación alineada a tus objetivos"
+      ],
+      "highlight": "Estrategias globales para crecer tu patrimonio"
+    },
+    {
+      "title": "Ejecución de Inversiones",
+      "type": "image",
+      "image": "/assets/images/services/ejecucion.jpg",
+      "description": [
+        "Coordinación con custodios internacionales",
+        "Gestión con fondos profesionales",
+        "Acceso a mercados globales",
+        "Implementación segura de inversiones",
+        "Supervisión de estrategia financiera"
+      ],
+      "highlight": "Implementación profesional de tu estrategia financiera"
+    },
+    {
+      "title": "Seguimiento Continuo",
+      "type": "image",
+      "image": "/assets/images/services/seguimiento.jpg",
+      "description": [
+        "Monitoreo constante del portafolio",
+        "Revisión periódica de resultados",
+        "Ajustes estratégicos según el mercado",
+        "Reportes claros de desempeño",
+        "Optimización constante del portafolio"
+      ],
+      "highlight": "Tu inversión siempre bajo supervisión estratégica"
+    },
+    {
+      "title": "Planificación Patrimonial y Retiro",
+      "type": "image",
+      "image": "/assets/images/services/retiro.jpg",
+      "description": [
+        "Construcción de patrimonio a largo plazo",
+        "Planificación para la jubilación",
+        "Protección del patrimonio familiar",
+        "Diversificación internacional del capital",
+        "Estrategias de estabilidad financiera"
+      ],
+      "highlight": "Construye seguridad financiera para tu futuro"
+    }
+  ],
+
+  "education": [
+    {
+      "title": "Asesoría Financiera Internacional",
+      "date": "Especialización",
+      "details": [
+        "Asesoría para profesionales y familias",
+        "Estrategias de inversión global",
+        "Planificación patrimonial a largo plazo",
+        "Optimización del capital disponible",
+        "Diversificación internacional"
+      ]
+    },
+    {
+      "title": "Estrategia de Inversión Global",
+      "date": "Mercados internacionales",
+      "details": [
+        "Inversión en índices globales",
+        "Diversificación internacional",
+        "Acceso a oportunidades globales",
+        "Protección frente a riesgos locales",
+        "Optimización del portafolio"
+      ]
+    },
+    {
+      "title": "Gestión Profesional del Patrimonio",
+      "date": "Planificación",
+      "details": [
+        "Estructuración de portafolios",
+        "Acompañamiento financiero personalizado",
+        "Evaluación de rendimiento",
+        "Ajustes estratégicos",
+        "Planificación financiera integral"
+      ]
+    },
+    {
+      "title": "Educación Financiera",
+      "date": "Formación continua",
+      "details": [
+        "Comprensión del sistema financiero",
+        "Aprendizaje sobre inversiones",
+        "Desarrollo de mentalidad financiera",
+        "Gestión inteligente del dinero",
+        "Toma de decisiones informadas"
+      ]
+    },
+    {
+      "title": "Planificación de Retiro",
+      "date": "Seguridad financiera",
+      "details": [
+        "Diseño de planes de retiro",
+        "Construcción de ingresos pasivos",
+        "Protección del patrimonio familiar",
+        "Estrategias de largo plazo",
+        "Estabilidad económica futura"
+      ]
+    }
+  ],
+
+  "slides": [
+    {
+      "image": "/assets/images/slides/slide1.jpg",
+      "title": "Inversiones en Índices Globales"
+    },
+    {
+      "image": "/assets/images/slides/slide2.jpg",
+      "title": "Diversificación Internacional"
+    },
+    {
+      "image": "/assets/images/slides/slide3.jpg",
+      "title": "Sectores Estratégicos Globales"
+    },
+    {
+      "image": "/assets/images/slides/slide4.jpg",
+      "title": "Fondos Gestionados Profesionalmente"
+    },
+    {
+      "image": "/assets/images/slides/slide5.jpg",
+      "title": "Crecimiento Patrimonial Global"
+    }
+  ],
+
+  "testimonials": [
+    {
+      "image": "/assets/images/testimonials/test1.jpg",
+      "name": "Carlos Andrade",
+      "title": "Empresario",
+      "message": "Gracias a la asesoría financiera pude organizar mis inversiones y proyectar un crecimiento patrimonial sólido.",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test2.jpg",
+      "name": "María Fernanda López",
+      "title": "Profesional independiente",
+      "message": "Aprendí a estructurar mis inversiones de manera internacional y a planificar mejor mi futuro financiero.",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test3.jpg",
+      "name": "Jorge Castillo",
+      "title": "Ingeniero",
+      "message": "El acompañamiento financiero ha sido clave para tomar decisiones estratégicas sobre mi patrimonio.",
+      "category": "Clientes"
+    }
+  ]
+}
